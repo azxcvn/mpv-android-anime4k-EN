@@ -1,7 +1,5 @@
 # XiaoMiao Player - Local Anime Video Real-Time Super-Resolution Player
 
-**[中文版本](https://github.com/azxcvn/mpv-android-anime4k/blob/master/README.md) | [English Version](../README.md)**
-
 An Android local video player based on libmpv, featuring an open-source implementation of the Anime4K real-time super-resolution algorithm optimized for anime/animations/Bangumi video styles, significantly enhancing the viewing experience of low-resolution anime.
 
 It also supports danmaku (bullet comments), subtitles, gesture controls, Bilibili Bangumi online playback, and more — and can also be used as a general-purpose local video player.
