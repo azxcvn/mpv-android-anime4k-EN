@@ -1,6 +1,6 @@
 # XiaoMiao Player - Local Anime Video Real-Time Super-Resolution Player
 
-**[中文版本](README.md) | [English Version](README_EN.md)**
+**[中文版本](https://github.com/azxcvn/mpv-android-anime4k/blob/master/README.md) | [English Version](../README.md)**
 
 An Android local video player based on libmpv, featuring an open-source implementation of the Anime4K real-time super-resolution algorithm optimized for anime/animations/Bangumi video styles, significantly enhancing the viewing experience of low-resolution anime.
 
@@ -30,7 +30,7 @@ It also supports danmaku (bullet comments), subtitles, gesture controls, Bilibil
 ## Disclaimer
 
 > [!IMPORTANT]
-> This project complies with the [GPL-3.0-or-later](LICENSE) open source license and is free and open source.
+> This project complies with the [GPL-3.0-or-later](../LICENSE) open source license and is free and open source.
 >
 > **Any form of redistribution must remain open source, comply with the same license, and retain the original author and copyright information.**
 
@@ -72,7 +72,7 @@ We strongly oppose and do not condone any form of piracy, illegal redistribution
 - **Super Resolution**: Anime4K real-time video super-resolution
 - **Others**: Screenshot capture, playback progress memory
 
-**Full feature details**: [Features Documentation](docs/features.md)
+**Full feature details**: [Features Documentation](features.md)
 
 ---
 
@@ -82,21 +82,21 @@ We strongly oppose and do not condone any form of piracy, illegal redistribution
 
 | Home | Video List | Bangumi | Web Sniffing |
 |---------|----------|----------|----------|
-| <img src="docs/screenshots/APP首页.jpg" width="250"/> | <img src="docs/screenshots/视频列表页.jpg" width="250"/> | <img src="docs/screenshots/番剧解析页.jpg" width="250"/> | <img src="docs/screenshots/网页嗅探页.jpg" width="250"/> |
+| <img src="screenshots/APP首页.jpg" width="250"/> | <img src="screenshots/视频列表页.jpg" width="250"/> | <img src="screenshots/番剧解析页.jpg" width="250"/> | <img src="screenshots/网页嗅探页.jpg" width="250"/> |
 
 | WebDAV | MediaInfo | Settings | Theme |
 |--------|-----------|------|------|
-| <img src="docs/screenshots/webdav页.jpg" width="250"/> | <img src="docs/screenshots/mediainfo.jpg" width="250"/> | <img src="docs/screenshots/设置页.jpg" width="250"/> | <img src="docs/screenshots/主题调整页.jpg" width="250"/> |
+| <img src="screenshots/webdav页.jpg" width="250"/> | <img src="screenshots/mediainfo.jpg" width="250"/> | <img src="screenshots/设置页.jpg" width="250"/> | <img src="screenshots/主题调整页.jpg" width="250"/> |
 
 ### Player Interface (Landscape)
 
 | Player Main | Danmaku System | Danmaku Settings | Gesture Controls |
 |------------|----------|----------|----------|
-| <img src="docs/screenshots/播放主界面.jpg" width="250"/> | <img src="docs/screenshots/弹幕系统.jpg" width="250"/> | <img src="docs/screenshots/弹幕设置页.jpg" width="250"/> | <img src="docs/screenshots/手势控制.jpg" width="250"/> |
+| <img src="screenshots/播放主界面.jpg" width="250"/> | <img src="screenshots/弹幕系统.jpg" width="250"/> | <img src="screenshots/弹幕设置页.jpg" width="250"/> | <img src="screenshots/手势控制.jpg" width="250"/> |
 
 | More Menu | Subtitle Settings | Resume Playback | Super Resolution |
 |----------|----------|----------|----------|
-| <img src="docs/screenshots/更多菜单页.jpg" width="250"/> | <img src="docs/screenshots/更多设置.jpg" width="250"/> | <img src="docs/screenshots/记忆播放.jpg" width="250"/> | <img src="docs/screenshots/超分功能页.jpg" width="250"/> |
+| <img src="screenshots/更多菜单页.jpg" width="250"/> | <img src="screenshots/更多设置.jpg" width="250"/> | <img src="screenshots/记忆播放.jpg" width="250"/> | <img src="screenshots/超分功能页.jpg" width="250"/> |
 
 ---
 
@@ -104,7 +104,7 @@ We strongly oppose and do not condone any form of piracy, illegal redistribution
 
 Semi-MVVM layered architecture based on the Manager pattern.
 
-View the complete technical architecture documentation: [project_architecture.md](docs/project_architecture.md)
+View the complete technical architecture documentation: [project_architecture.md](project_architecture.md)
 
 ## Acknowledgments
 
@@ -197,13 +197,13 @@ Thanks to the following projects for providing API services and technical docume
 
 Public API services from Bilibili and DanDanPlay are used for Bangumi playback and danmaku matching functionality.
 
-Detailed API list: [Third-Party API Documentation](docs/third_party_api.md)
+Detailed API list: [Third-Party API Documentation](third_party_api.md)
 
 ### Data Security
 
 Login credentials are stored locally on the device using AES-256 encryption and are not uploaded to any server.
 
-Detailed security notes: [Data Security Documentation](docs/data_security.md)
+Detailed security notes: [Data Security Documentation](data_security.md)
 
 ### Permission Notes
 
@@ -216,18 +216,18 @@ The app requests the following permissions:
 
 ## Technical Documentation
 
-- **[Project Architecture & Tech Stack](docs/project_architecture.md)** - Project architecture and tech stack overview
-- **[Build Guide](docs/development_guide.md)** - Project build and DanDanPlay API configuration tutorial
-- **[.nomedia Support](docs/nomedia_support.md)** - .nomedia file handling mechanism
-- **[WebDAV Usage Guide](docs/webdav使用说明.md)** - WebDAV configuration and usage tutorial
-- **[Third-Party API Usage](docs/third_party_api.md)** - Detailed list of third-party APIs used
-- **[Data Security](docs/data_security.md)** - Data encryption and security mechanism notes
-- **[Bilibili Login Mechanism](docs/bilibili_login.md)** - Bilibili login process and implementation principles
-- **[Bilibili Bangumi Parsing](docs/bilibili_bangumi.md)** - Bangumi parsing and playback implementation
-- **[Bilibili Danmaku Download](docs/bilibili_danmaku_download.md)** - Danmaku download algorithm and optimization strategies
-- **[Bilibili Download Principles](docs/bilibili_download_principle.md)** - Video/Bangumi download implementation principles
-- **[Bilibili Security Analysis](docs/bilibili_security_analysis.md)** - Anti-crawler and security mechanism analysis
-- **[Device Info Detection](docs/device_info_detection.md)** - Device hardware detection principles and API reference
+- **[Project Architecture & Tech Stack](project_architecture.md)** - Project architecture and tech stack overview
+- **[Build Guide](development_guide.md)** - Project build and DanDanPlay API configuration tutorial
+- **[.nomedia Support](nomedia_support.md)** - .nomedia file handling mechanism
+- **[WebDAV Usage Guide](webdav使用说明.md)** - WebDAV configuration and usage tutorial
+- **[Third-Party API Usage](third_party_api.md)** - Detailed list of third-party APIs used
+- **[Data Security](data_security.md)** - Data encryption and security mechanism notes
+- **[Bilibili Login Mechanism](bilibili_login.md)** - Bilibili login process and implementation principles
+- **[Bilibili Bangumi Parsing](bilibili_bangumi.md)** - Bangumi parsing and playback implementation
+- **[Bilibili Danmaku Download](bilibili_danmaku_download.md)** - Danmaku download algorithm and optimization strategies
+- **[Bilibili Download Principles](bilibili_download_principle.md)** - Video/Bangumi download implementation principles
+- **[Bilibili Security Analysis](bilibili_security_analysis.md)** - Anti-crawler and security mechanism analysis
+- **[Device Info Detection](device_info_detection.md)** - Device hardware detection principles and API reference
 
 ---
 
